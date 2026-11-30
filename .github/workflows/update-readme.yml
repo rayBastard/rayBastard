@@ -32,15 +32,25 @@ jobs:
           landed = [(i["closed_at"][:10], i["title"], i["html_url"]) for i in api(
               f"search/issues?q=repo:ccxt/ccxt+type:pr+author:{USER}+is:merged&sort=updated&order=desc&per_page=20")["items"]]
 
-          # maintainers also ship PRs inside batch commits, which closes them unmerged
+          # Maintainers also ship PRs inside a batch wrapper PR, which closes the
+          # originals unmerged. The batch commit subject truncates its PR list
+          # ("Batch 9 PRs: #31195, #31147, #31006\u2026"), so read the wrapper PR body
+          # instead - it carries one "Closes #N" table row per batched PR.
           batched = {}
-          for commit in api("repos/ccxt/ccxt/commits?sha=master&per_page=100"):
-              subject = commit["commit"]["message"].split("\n")[0]
-              if re.search(r"(?i)\bbatch\b", subject):
-                  for number in re.findall(r"#(\d+)", subject):
-                      batched.setdefault(number, commit["commit"]["committer"]["date"][:10])
+          # other PRs merely mention "batch" in their title, so keep the two wrapper shapes
+          WRAPPER = re.compile(r"(?i)^batch \d+ prs:|merge-gate-green")
+          for wrapper in api("search/issues?q=repo:ccxt/ccxt+type:pr+is:merged+batch+in:title"
+                             "&sort=created&order=desc&per_page=20")["items"]:
+              if not WRAPPER.search(wrapper["title"]):
+                  continue
+              pull = api(f"repos/ccxt/ccxt/pulls/{wrapper['number']}")
+              date = (pull["merged_at"] or "")[:10]
+              if not date:
+                  continue
+              for number in re.findall(r"Closes #(\d+)", pull["body"] or ""):
+                  batched.setdefault(number, date)
           if batched:
-              for i in api(f"search/issues?q=repo:ccxt/ccxt+type:pr+author:{USER}+is:closed+is:unmerged&sort=updated&order=desc&per_page=50")["items"]:
+              for i in api(f"search/issues?q=repo:ccxt/ccxt+type:pr+author:{USER}+is:closed+is:unmerged&sort=updated&order=desc&per_page=100")["items"]:
                   date = batched.get(str(i["number"]))
                   if date:
                       landed.append((date, i["title"], i["html_url"]))
