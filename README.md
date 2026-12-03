@@ -34,11 +34,11 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 ## 🚧 Currently working on
 
 <!-- CCXT-OPEN-PRS:START -->
+- [fix(go): guard the websocket client registry with a mutex](https://github.com/ccxt/ccxt/pull/31447) · opened 2026-12-02
+- [fix(bingx): forward the limit argument to the watchOrderBook cache](https://github.com/ccxt/ccxt/pull/31446) · opened 2026-12-02
+- [docs(xt): correct response samples that contradict the live payloads](https://github.com/ccxt/ccxt/pull/31445) · opened 2026-12-02
 - [fix(okx): stop unWatchOHLCV from throwing on an uncached symbol](https://github.com/ccxt/ccxt/pull/31320) · opened 2026-11-22
 - [docs(bingx): drop INDEX_PRICE from the editOrder working types](https://github.com/ccxt/ccxt/pull/31319) · opened 2026-11-22
-- [fix(lighter): declare the market types so exchange.features resolves](https://github.com/ccxt/ccxt/pull/31311) · opened 2026-11-21
-- [fix(p2b): stamp the ws order book with the local receive time](https://github.com/ccxt/ccxt/pull/31282) · opened 2026-11-18
-- [fix(p2b): subscribe to the full order book instead of grouping prices](https://github.com/ccxt/ccxt/pull/31238) · opened 2026-11-16
 <!-- CCXT-OPEN-PRS:END -->
 
 ## 🧰 Languages & tools
