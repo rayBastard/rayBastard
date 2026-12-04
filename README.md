@@ -22,11 +22,11 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 ## 🔀 Latest PRs landed in ccxt/ccxt
 
 <!-- CCXT-PRS:START -->
+- [fix(bingx): forward the limit argument to the watchOrderBook cache](https://github.com/ccxt/ccxt/pull/31446) · 2026-12-03
 - [fix(toobit): correct the spot triggerPrice and symbolRequired features](https://github.com/ccxt/ccxt/pull/31324) · 2026-11-24
 - [feat(poloniex): add fetchFundingRate](https://github.com/ccxt/ccxt/pull/31313) · 2026-11-23
 - [fix(poloniex): classify api key failures as authentication errors](https://github.com/ccxt/ccxt/pull/31298) · 2026-11-20
 - [docs(bingx): document addMargin and reduceMargin](https://github.com/ccxt/ccxt/pull/31297) · 2026-11-20
-- [docs(xt): document the tag param on withdraw instead of fetchFundingInterval](https://github.com/ccxt/ccxt/pull/31281) · 2026-11-19
 <!-- CCXT-PRS:END -->
 
 <sub>↻ auto-updated by GitHub Actions</sub>
@@ -35,10 +35,10 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 
 <!-- CCXT-OPEN-PRS:START -->
 - [fix(go): guard the websocket client registry with a mutex](https://github.com/ccxt/ccxt/pull/31447) · opened 2026-12-02
-- [fix(bingx): forward the limit argument to the watchOrderBook cache](https://github.com/ccxt/ccxt/pull/31446) · opened 2026-12-02
 - [docs(xt): correct response samples that contradict the live payloads](https://github.com/ccxt/ccxt/pull/31445) · opened 2026-12-02
 - [fix(okx): stop unWatchOHLCV from throwing on an uncached symbol](https://github.com/ccxt/ccxt/pull/31320) · opened 2026-11-22
 - [docs(bingx): drop INDEX_PRICE from the editOrder working types](https://github.com/ccxt/ccxt/pull/31319) · opened 2026-11-22
+- [fix(lighter): declare the market types so exchange.features resolves](https://github.com/ccxt/ccxt/pull/31311) · opened 2026-11-21
 <!-- CCXT-OPEN-PRS:END -->
 
 ## 🧰 Languages & tools
