@@ -34,11 +34,11 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 ## 🚧 Currently working on
 
 <!-- CCXT-OPEN-PRS:START -->
+- [feat(poloniex): add fetchOpenInterest](https://github.com/ccxt/ccxt/pull/31491) · opened 2026-12-06
 - [fix(p2b): open one ws connection per watched order book](https://github.com/ccxt/ccxt/pull/31487) · opened 2026-12-06
 - [fix(p2b): stamp the ws order book with the local receive time](https://github.com/ccxt/ccxt/pull/31282) · opened 2026-11-18
 - [fix(p2b): subscribe to the full order book instead of grouping prices](https://github.com/ccxt/ccxt/pull/31238) · opened 2026-11-16
 - [fix(okx): honor the watchOrderBook limit on books5 and bbo-tbt](https://github.com/ccxt/ccxt/pull/31485) · opened 2026-12-05
-- [fix(toobit): declare the swap features block](https://github.com/ccxt/ccxt/pull/31486) · opened 2026-12-05
 <!-- CCXT-OPEN-PRS:END -->
 
 ## 🧰 Languages & tools
