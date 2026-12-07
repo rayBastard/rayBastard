@@ -22,11 +22,11 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 ## 🔀 Latest PRs landed in ccxt/ccxt
 
 <!-- CCXT-PRS:START -->
+- [fix(toobit): declare the swap features block](https://github.com/ccxt/ccxt/pull/31486) · 2026-12-07
+- [feat(poloniex): add fetchOpenInterest](https://github.com/ccxt/ccxt/pull/31491) · 2026-12-07
 - [fix(gate): add 2h funding interval to parseFundingInterval](https://github.com/ccxt/ccxt/pull/31483) · 2026-12-05
 - [docs(bingx): drop INDEX_PRICE from the editOrder working types](https://github.com/ccxt/ccxt/pull/31319) · 2026-12-05
 - [fix(bingx): forward the limit argument to the watchOrderBook cache](https://github.com/ccxt/ccxt/pull/31446) · 2026-12-03
-- [fix(toobit): correct the spot triggerPrice and symbolRequired features](https://github.com/ccxt/ccxt/pull/31324) · 2026-11-24
-- [feat(poloniex): add fetchFundingRate](https://github.com/ccxt/ccxt/pull/31313) · 2026-11-23
 <!-- CCXT-PRS:END -->
 
 <sub>↻ auto-updated by GitHub Actions</sub>
@@ -34,11 +34,11 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 ## 🚧 Currently working on
 
 <!-- CCXT-OPEN-PRS:START -->
-- [feat(poloniex): add fetchOpenInterest](https://github.com/ccxt/ccxt/pull/31491) · opened 2026-12-06
 - [fix(p2b): open one ws connection per watched order book](https://github.com/ccxt/ccxt/pull/31487) · opened 2026-12-06
 - [fix(p2b): stamp the ws order book with the local receive time](https://github.com/ccxt/ccxt/pull/31282) · opened 2026-11-18
 - [fix(p2b): subscribe to the full order book instead of grouping prices](https://github.com/ccxt/ccxt/pull/31238) · opened 2026-11-16
 - [fix(okx): honor the watchOrderBook limit on books5 and bbo-tbt](https://github.com/ccxt/ccxt/pull/31485) · opened 2026-12-05
+- [fix(lighter): read fetchMyTrades from the public trades endpoint  ](https://github.com/ccxt/ccxt/pull/31475) · opened 2026-12-04
 <!-- CCXT-OPEN-PRS:END -->
 
 ## 🧰 Languages & tools
