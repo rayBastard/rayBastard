@@ -22,11 +22,11 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 ## 🔀 Latest PRs landed in ccxt/ccxt
 
 <!-- CCXT-PRS:START -->
+- [fix(modetrade): send the TP/SL algo order shape the venue accepts](https://github.com/ccxt/ccxt/pull/31552) · 2026-12-11
 - [fix(toobit): declare the swap features block](https://github.com/ccxt/ccxt/pull/31486) · 2026-12-07
 - [feat(poloniex): add fetchOpenInterest](https://github.com/ccxt/ccxt/pull/31491) · 2026-12-07
 - [fix(gate): add 2h funding interval to parseFundingInterval](https://github.com/ccxt/ccxt/pull/31483) · 2026-12-05
 - [docs(bingx): drop INDEX_PRICE from the editOrder working types](https://github.com/ccxt/ccxt/pull/31319) · 2026-12-05
-- [fix(bingx): forward the limit argument to the watchOrderBook cache](https://github.com/ccxt/ccxt/pull/31446) · 2026-12-03
 <!-- CCXT-PRS:END -->
 
 <sub>↻ auto-updated by GitHub Actions</sub>
@@ -37,8 +37,8 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 - [fix(latoken): declare the base fee tier and the quote fee side](https://github.com/ccxt/ccxt/pull/31563) · opened 2026-12-10
 - [fix(mexc): keep the shared bookTicker channel alive on unWatch](https://github.com/ccxt/ccxt/pull/31562) · opened 2026-12-10
 - [fix(krakenfutures): set the market amount limit from maxPositionSize](https://github.com/ccxt/ccxt/pull/31553) · opened 2026-12-09
-- [fix(modetrade): send the TP/SL algo order shape the venue accepts](https://github.com/ccxt/ccxt/pull/31552) · opened 2026-12-09
 - [fix(p2b): open one ws connection per watched order book](https://github.com/ccxt/ccxt/pull/31487) · opened 2026-12-06
+- [fix(p2b): stamp the ws order book with the local receive time](https://github.com/ccxt/ccxt/pull/31282) · opened 2026-11-18
 <!-- CCXT-OPEN-PRS:END -->
 
 ## 🧰 Languages & tools
