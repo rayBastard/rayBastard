@@ -34,11 +34,11 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 ## 🚧 Currently working on
 
 <!-- CCXT-OPEN-PRS:START -->
+- [fix(nado): put extra params inside the tagged request object](https://github.com/ccxt/ccxt/pull/31579) · opened 2026-12-11
 - [fix(latoken): declare the base fee tier and the quote fee side](https://github.com/ccxt/ccxt/pull/31563) · opened 2026-12-10
 - [fix(mexc): keep the shared bookTicker channel alive on unWatch](https://github.com/ccxt/ccxt/pull/31562) · opened 2026-12-10
 - [fix(krakenfutures): set the market amount limit from maxPositionSize](https://github.com/ccxt/ccxt/pull/31553) · opened 2026-12-09
 - [fix(p2b): open one ws connection per watched order book](https://github.com/ccxt/ccxt/pull/31487) · opened 2026-12-06
-- [fix(p2b): stamp the ws order book with the local receive time](https://github.com/ccxt/ccxt/pull/31282) · opened 2026-11-18
 <!-- CCXT-OPEN-PRS:END -->
 
 ## 🧰 Languages & tools
