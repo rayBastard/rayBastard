@@ -22,11 +22,11 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 ## 🔀 Latest PRs landed in ccxt/ccxt
 
 <!-- CCXT-PRS:START -->
+- [fix(build): prune the go thread safety test from granular builds](https://github.com/ccxt/ccxt/pull/31586) · 2026-12-13
+- [feat(bitstamp): add the missing documented REST endpoints](https://github.com/ccxt/ccxt/pull/31585) · 2026-12-13
 - [fix(modetrade): send the TP/SL algo order shape the venue accepts](https://github.com/ccxt/ccxt/pull/31552) · 2026-12-11
 - [fix(toobit): declare the swap features block](https://github.com/ccxt/ccxt/pull/31486) · 2026-12-07
 - [feat(poloniex): add fetchOpenInterest](https://github.com/ccxt/ccxt/pull/31491) · 2026-12-07
-- [fix(gate): add 2h funding interval to parseFundingInterval](https://github.com/ccxt/ccxt/pull/31483) · 2026-12-05
-- [docs(bingx): drop INDEX_PRICE from the editOrder working types](https://github.com/ccxt/ccxt/pull/31319) · 2026-12-05
 <!-- CCXT-PRS:END -->
 
 <sub>↻ auto-updated by GitHub Actions</sub>
