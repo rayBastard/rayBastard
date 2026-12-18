@@ -22,11 +22,11 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 ## 🔀 Latest PRs landed in ccxt/ccxt
 
 <!-- CCXT-PRS:START -->
+- [fix(p2b): subscribe to the full order book instead of grouping prices](https://github.com/ccxt/ccxt/pull/31238) · 2026-12-18
+- [fix(lighter): read fetchMyTrades from the public trades endpoint  ](https://github.com/ccxt/ccxt/pull/31475) · 2026-12-18
+- [fix(krakenfutures): set the market amount limit from maxPositionSize](https://github.com/ccxt/ccxt/pull/31553) · 2026-12-18
+- [docs(xt): correct response samples that contradict the live payloads](https://github.com/ccxt/ccxt/pull/31445) · 2026-12-18
 - [fix(delta): correct the createOrder trigger and timeInForce features](https://github.com/ccxt/ccxt/pull/31603) · 2026-12-17
-- [docs(alpaca): replace dead doc links in eleven methods](https://github.com/ccxt/ccxt/pull/31604) · 2026-12-16
-- [fix(build): prune the go thread safety test from granular builds](https://github.com/ccxt/ccxt/pull/31586) · 2026-12-13
-- [feat(bitstamp): add the missing documented REST endpoints](https://github.com/ccxt/ccxt/pull/31585) · 2026-12-13
-- [fix(modetrade): send the TP/SL algo order shape the venue accepts](https://github.com/ccxt/ccxt/pull/31552) · 2026-12-11
 <!-- CCXT-PRS:END -->
 
 <sub>↻ auto-updated by GitHub Actions</sub>
@@ -37,8 +37,8 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 - [fix(nado): put extra params inside the tagged request object](https://github.com/ccxt/ccxt/pull/31579) · opened 2026-12-11
 - [fix(latoken): declare the base fee tier and the quote fee side](https://github.com/ccxt/ccxt/pull/31563) · opened 2026-12-10
 - [fix(mexc): keep the shared bookTicker channel alive on unWatch](https://github.com/ccxt/ccxt/pull/31562) · opened 2026-12-10
-- [fix(krakenfutures): set the market amount limit from maxPositionSize](https://github.com/ccxt/ccxt/pull/31553) · opened 2026-12-09
 - [fix(p2b): open one ws connection per watched order book](https://github.com/ccxt/ccxt/pull/31487) · opened 2026-12-06
+- [fix(p2b): stamp the ws order book with the local receive time](https://github.com/ccxt/ccxt/pull/31282) · opened 2026-11-18
 <!-- CCXT-OPEN-PRS:END -->
 
 ## 🧰 Languages & tools
