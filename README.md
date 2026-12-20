@@ -34,11 +34,11 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 ## 🚧 Currently working on
 
 <!-- CCXT-OPEN-PRS:START -->
+- [fix(lighter): aggregate the order book into unique price levels](https://github.com/ccxt/ccxt/pull/31655) · opened 2026-12-20
+- [fix(krakenfutures): mark suspended and expired contracts inactive](https://github.com/ccxt/ccxt/pull/31654) · opened 2026-12-20
 - [fix(hyperliquid): correct the createOrder marketBuyRequiresPrice feature](https://github.com/ccxt/ccxt/pull/31650) · opened 2026-12-20
 - [fix(bitbank): map the undocumented 10010 error code to PermissionDenied](https://github.com/ccxt/ccxt/pull/31649) · opened 2026-12-20
 - [docs(bigone): replace dead doc links in urls.doc and 22 methods](https://github.com/ccxt/ccxt/pull/31648) · opened 2026-12-19
-- [fix(kucoin): guard unsupported contract timeframes in fetchOHLCV](https://github.com/ccxt/ccxt/pull/31647) · opened 2026-12-19
-- [fix(nado): put extra params inside the tagged request object](https://github.com/ccxt/ccxt/pull/31579) · opened 2026-12-11
 <!-- CCXT-OPEN-PRS:END -->
 
 ## 🧰 Languages & tools
