@@ -22,11 +22,11 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 ## 🔀 Latest PRs landed in ccxt/ccxt
 
 <!-- CCXT-PRS:START -->
+- [fix(lighter): declare the market types so exchange.features resolves](https://github.com/ccxt/ccxt/pull/31311) · 2026-12-21
+- [fix(latoken): declare the base fee tier and the quote fee side](https://github.com/ccxt/ccxt/pull/31563) · 2026-12-21
+- [fix(krakenfutures): mark suspended and expired contracts inactive](https://github.com/ccxt/ccxt/pull/31654) · 2026-12-21
+- [fix(hyperliquid): correct the createOrder marketBuyRequiresPrice feature](https://github.com/ccxt/ccxt/pull/31650) · 2026-12-21
 - [fix(p2b): subscribe to the full order book instead of grouping prices](https://github.com/ccxt/ccxt/pull/31238) · 2026-12-18
-- [fix(lighter): read fetchMyTrades from the public trades endpoint  ](https://github.com/ccxt/ccxt/pull/31475) · 2026-12-18
-- [fix(krakenfutures): set the market amount limit from maxPositionSize](https://github.com/ccxt/ccxt/pull/31553) · 2026-12-18
-- [docs(xt): correct response samples that contradict the live payloads](https://github.com/ccxt/ccxt/pull/31445) · 2026-12-18
-- [fix(delta): correct the createOrder trigger and timeInForce features](https://github.com/ccxt/ccxt/pull/31603) · 2026-12-17
 <!-- CCXT-PRS:END -->
 
 <sub>↻ auto-updated by GitHub Actions</sub>
@@ -34,11 +34,11 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 ## 🚧 Currently working on
 
 <!-- CCXT-OPEN-PRS:START -->
+- [fix(kucoin): guard unsupported contract timeframes in fetchOHLCV](https://github.com/ccxt/ccxt/pull/31647) · opened 2026-12-19
 - [fix(lighter): aggregate the order book into unique price levels](https://github.com/ccxt/ccxt/pull/31655) · opened 2026-12-20
-- [fix(krakenfutures): mark suspended and expired contracts inactive](https://github.com/ccxt/ccxt/pull/31654) · opened 2026-12-20
-- [fix(hyperliquid): correct the createOrder marketBuyRequiresPrice feature](https://github.com/ccxt/ccxt/pull/31650) · opened 2026-12-20
 - [fix(bitbank): map the undocumented 10010 error code to PermissionDenied](https://github.com/ccxt/ccxt/pull/31649) · opened 2026-12-20
 - [docs(bigone): replace dead doc links in urls.doc and 22 methods](https://github.com/ccxt/ccxt/pull/31648) · opened 2026-12-19
+- [fix(nado): put extra params inside the tagged request object](https://github.com/ccxt/ccxt/pull/31579) · opened 2026-12-11
 <!-- CCXT-OPEN-PRS:END -->
 
 ## 🧰 Languages & tools
