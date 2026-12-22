@@ -34,7 +34,7 @@ CCXT is a single TypeScript codebase transpiled to **JavaScript, Python, PHP, C#
 ## 🚧 Currently working on
 
 <!-- CCXT-OPEN-PRS:START -->
-- [fix(kucoin): guard unsupported contract timeframes in fetchOHLCV](https://github.com/ccxt/ccxt/pull/31647) · opened 2026-12-19
+- [fix(kucoin): map 3m and 1M contract timeframes in fetchOHLCV](https://github.com/ccxt/ccxt/pull/31647) · opened 2026-12-19
 - [fix(lighter): aggregate the order book into unique price levels](https://github.com/ccxt/ccxt/pull/31655) · opened 2026-12-20
 - [fix(bitbank): map the undocumented 10010 error code to PermissionDenied](https://github.com/ccxt/ccxt/pull/31649) · opened 2026-12-20
 - [docs(bigone): replace dead doc links in urls.doc and 22 methods](https://github.com/ccxt/ccxt/pull/31648) · opened 2026-12-19
